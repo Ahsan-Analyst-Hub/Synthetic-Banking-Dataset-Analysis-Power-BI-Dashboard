@@ -194,3 +194,32 @@ This project demonstrates practical experience in:
 - Data visualization techniques
 
 ## Repository Structure
+
+<img width="463" height="221" alt="Image" src="https://github.com/user-attachments/assets/5a2ca6f7-8998-439b-b811-ff0e939bf113" />
+
+## Possible Future Improvements
+
+Potential future enhancements include:
+- Real-time banking data integration
+- Advanced fraud detection analysis
+- Customer churn prediction
+- Predictive financial analytics
+- Machine learning integration
+- Automated reporting pipelines
+
+## Conclusion
+
+This project showcases a complete banking analytics workflow from raw relational datasets to business
+intelligence dashboards.
+
+By combining SQL for data preparation and Power BI for visualization, the project delivers meaningful
+banking KPIs and interactive dashboards that support analytical decision-making.
+
+It highlights practical skills in database management, data analytics, and business intelligence reporting
+using industry-standard tools.
+
+## Author
+- Ahsan ul haq
+
+## License
+- This project is intended for educational and portfolio purposes.
