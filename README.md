@@ -211,7 +211,8 @@ Potential future enhancements include:
 
 # 📷 Dashboard Preview
 
-<img width="1366" height="780" alt="Image" src="https://github.com/user-attachments/assets/f999f0cb-4227-4135-b991-e409cf561214" />
+<img width="679" height="394" alt="Image" src="https://github.com/user-attachments/assets/4f6c27c6-8404-4fec-a6b0-e11bd24309cc" />
+<img width="679" height="394" alt="Image" src="https://github.com/user-attachments/assets/85c66556-620d-47f2-81f0-42a37c3571d4" />
 
 ---
 
