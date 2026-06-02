@@ -207,6 +207,14 @@ Potential future enhancements include:
 - Machine learning integration
 - Automated reporting pipelines
 
+---
+
+# 📷 Dashboard Preview
+
+<img width="1366" height="780" alt="Image" src="https://github.com/user-attachments/assets/f999f0cb-4227-4135-b991-e409cf561214" />
+
+---
+
 ## Conclusion
 
 This project showcases a complete banking analytics workflow from raw relational datasets to business
